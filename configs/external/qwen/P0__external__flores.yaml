@@ -1,0 +1,6 @@
+# Zero-shot baseline on the frozen external set only (plan A.9). Written 2026-12-12, before any in-domain pair exists.
+# Separate run ID from harrat/qwen/P0/main/10k/seed42, which stays free for the full P0 run (dev, test, flores, challenge).
+run_id: harrat/qwen/P0/external/flores/seed42
+model: qwen
+mode: generate
+eval_sets: [flores]

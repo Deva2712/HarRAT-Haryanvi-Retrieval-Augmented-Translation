@@ -1,0 +1,28 @@
+{
+ "mode": "generate",
+ "device": "cuda",
+ "load_4bit": true,
+ "model": {
+  "repo": "google/gemma-3-4b-it",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "licence": "gemma",
+  "gated": "manual",
+  "input": "text-only"
+ },
+ "index_check": "6369 pool pairs, all from training productions",
+ "lora_modules": {
+  "count": 238,
+  "families": [
+   "down_proj",
+   "gate_proj",
+   "k_proj",
+   "o_proj",
+   "q_proj",
+   "up_proj",
+   "v_proj"
+  ],
+  "trainable_params": 0
+ },
+ "wall_hours": 1.202295847800043,
+ "peak_gb": 7.135546684265137
+}

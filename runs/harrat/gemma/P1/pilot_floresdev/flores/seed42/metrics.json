@@ -1,0 +1,15 @@
+{
+ "mode": "generate",
+ "device": "cuda",
+ "load_4bit": true,
+ "model": {
+  "repo": "google/gemma-3-4b-it",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "licence": "gemma",
+  "gated": "manual",
+  "input": "text-only"
+ },
+ "index_check": "997 pool pairs, all from training productions",
+ "wall_hours": 0.25063608527183534,
+ "peak_gb": 4.870870113372803
+}

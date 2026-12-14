@@ -1,0 +1,14 @@
+{
+ "mode": "generate",
+ "device": "cuda",
+ "load_4bit": true,
+ "model": {
+  "repo": "google/gemma-3-4b-it",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "licence": "gemma",
+  "gated": "manual",
+  "input": "text-only"
+ },
+ "wall_hours": 0.20473834680186379,
+ "peak_gb": 4.046921253204346
+}

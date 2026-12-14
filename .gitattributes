@@ -1,0 +1,9 @@
+# local clean filter "redact" replaces the DGX account name and login address on commit
+*.sh filter=redact
+*.log filter=redact
+*.txt filter=redact
+*.csv filter=redact
+*.md filter=redact
+*.json filter=redact
+*.yaml filter=redact
+*.py filter=redact

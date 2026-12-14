@@ -1,0 +1,49 @@
+{
+ "mode": "sft",
+ "device": "cuda",
+ "load_4bit": true,
+ "model": {
+  "repo": "meta-llama/Llama-3.2-3B-Instruct",
+  "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+  "licence": "llama3.2",
+  "gated": "manual"
+ },
+ "index_check": "6369 pool pairs, all from training productions",
+ "lora_modules": {
+  "count": 196,
+  "families": [
+   "down_proj",
+   "gate_proj",
+   "k_proj",
+   "o_proj",
+   "q_proj",
+   "up_proj",
+   "v_proj"
+  ],
+  "trainable_params": 97255424
+ },
+ "sft": {
+  "history": [
+   {
+    "step": 3185,
+    "dev_loss": 1.0862793922424316
+   },
+   {
+    "step": 6370,
+    "dev_loss": 1.0879732370376587
+   },
+   {
+    "step": 9555,
+    "dev_loss": 1.1339776515960693
+   }
+  ],
+  "selected": 0,
+  "rule": "lowest dev loss",
+  "train_examples": 12738,
+  "train_prompt_tokens": 1633624,
+  "train_target_tokens": 812655
+ },
+ "train_hours": 2.3476215520832273,
+ "wall_hours": 2.891879197292858,
+ "peak_gb": 6.786369800567627
+}

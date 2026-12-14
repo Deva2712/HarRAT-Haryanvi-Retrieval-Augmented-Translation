@@ -1,0 +1,17 @@
+QUOTA: account 30524 MB of 51200, harrat 813 MB
+torch 2.11.0+cu126 cuda available True
+QUOTA: account 30524 MB of 51200, harrat 813 MB
+== configs/pilot_bible/llama/P2__pilot_bible__1k.yaml 2026-12-13 16:48:08
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:33<00:33, 33.35s/it]Fetching 2 files: 100%|██████████| 2/2 [00:52<00:00, 24.77s/it]Fetching 2 files: 100%|██████████| 2/2 [00:52<00:00, 26.06s/it]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 1/254 [00:00<00:35,  7.20it/s]Loading weights:   6%|▌         | 14/254 [00:00<00:03, 68.30it/s]Loading weights:  15%|█▌        | 39/254 [00:00<00:01, 138.72it/s]Loading weights:  23%|██▎       | 59/254 [00:00<00:01, 159.72it/s]Loading weights:  33%|███▎      | 84/254 [00:00<00:00, 187.52it/s]Loading weights:  41%|████      | 104/254 [00:00<00:00, 188.13it/s]Loading weights:  50%|█████     | 127/254 [00:00<00:00, 200.56it/s]Loading weights:  58%|█████▊    | 148/254 [00:00<00:00, 200.65it/s]Loading weights:  67%|██████▋   | 171/254 [00:00<00:00, 206.95it/s]Loading weights:  76%|███████▌  | 192/254 [00:01<00:00, 206.05it/s]Loading weights:  84%|████████▍ | 213/254 [00:01<00:00, 204.17it/s]Loading weights:  93%|█████████▎| 237/254 [00:01<00:00, 206.95it/s]Loading weights: 100%|██████████| 254/254 [00:01<00:00, 183.96it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  29%|██▊       | 2/7 [00:00<00:00,  8.39it/s]Fetching 7 files: 100%|██████████| 7/7 [00:01<00:00,  3.73it/s]Fetching 7 files: 100%|██████████| 7/7 [00:01<00:00,  3.91it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  25%|██▌       | 2/8 [00:00<00:00,  8.89it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  4.55it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  4.72it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:   5%|▍         | 1/21 [00:00<00:04,  4.35it/s]Fetching 21 files:  48%|████▊     | 10/21 [00:00<00:00, 25.22it/s]Fetching 21 files:  86%|████████▌ | 18/21 [00:00<00:00, 29.99it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 30.25it/s]
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+completed: harrat/llama/P2/pilot_bible/1k/seed42
+RUN configs/pilot_bible/llama/P2__pilot_bible__1k.yaml EXIT 0
+12 result rows -> /dgxa_home/DGX_USER/harrat/pilot_bible/results/auto.json
+SCRATCH USED (deleted now): 13G	/tmp/harrat_DGX_USER_46973
+QUOTA: account 30898 MB of 51200, harrat 1187 MB
+JOB END 2026-12-13 17:44:46

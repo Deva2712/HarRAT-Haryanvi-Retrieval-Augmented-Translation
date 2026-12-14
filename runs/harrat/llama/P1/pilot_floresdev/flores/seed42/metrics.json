@@ -1,0 +1,14 @@
+{
+ "mode": "generate",
+ "device": "cuda",
+ "load_4bit": true,
+ "model": {
+  "repo": "meta-llama/Llama-3.2-3B-Instruct",
+  "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+  "licence": "llama3.2",
+  "gated": "manual"
+ },
+ "index_check": "997 pool pairs, all from training productions",
+ "wall_hours": 0.3755163739787208,
+ "peak_gb": 4.730244159698486
+}

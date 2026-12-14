@@ -1,0 +1,15 @@
+{
+ "release": "google/IndicGenBench_flores_in @ f8650438298df086750ff4973661bb58a201a5ee (CC-BY-SA 4.0)",
+ "split": "devtest only; dev split not downloaded, never used",
+ "pairs": 1012,
+ "hi_unmatched": 0,
+ "overlap_gt_50pct_vs_ingested_pool": 0,
+ "flagged_ids": [],
+ "leakage_opportunities": "TBD (needs lexicon_eval.tsv)",
+ "sha256": {
+  "FREEZE_REPORT.json": "dc7c9a73685b927d7f2815426361b892808db115cb2ebb69ebfac3eb965223b4",
+  "flores_en_bgc_test.json": "dc9471029137e3fe4a5e447fc97a20c923843028e6634fc90c379c00c9230001",
+  "flores_en_hi_test.json": "ab4eead1bdf54f7d8e6a266b9dd058be862e40337b57dbb7432986def2e11c91",
+  "flores_in_bgc_hi_devtest.jsonl": "2959e1289217c200aee149e3ce0dd4fb54b675432a0a1b5c60975a6248950f59"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "haryanvi_verses": 7702,
+ "hindi_verses": 31104,
+ "joined": 7702,
+ "dropped_length_filter": 173,
+ "pairs": {
+  "train": 6369,
+  "dev": 282,
+  "test": 500
+ },
+ "books": {
+  "train": [
+   "1CO",
+   "1JN",
+   "1PE",
+   "1TH",
+   "1TI",
+   "2CO",
+   "2PE",
+   "2TH",
+   "2TI",
+   "3JN",
+   "ACT",
+   "COL",
+   "EPH",
+   "GAL",
+   "JAS",
+   "JUD",
+   "LUK",
+   "MAT",
+   "MRK",
+   "PHM",
+   "PHP",
+   "REV",
+   "ROM",
+   "TIT"
+  ],
+  "dev": [
+   "HEB"
+  ],
+  "test": [
+   "JHN"
+  ]
+ },
+ "words_train": {
+  "hindi": 146882,
+  "haryanvi": 164824
+ },
+ "sha256": {
+  "hin2017_vpl.zip": "9c73d21209825897246cf22b71c15f0a7d73b3f194452ae907c1b21d7bb663d4"
+ },
+ "sources": "Snow Mountain bgc @ b7847b7 (CC-BY-SA 4.0); eBible.org hin2017 IRV (CC-BY-SA 4.0), fetched 2026-12-13"
+}

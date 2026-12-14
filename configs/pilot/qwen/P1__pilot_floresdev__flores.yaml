@@ -1,0 +1,7 @@
+run_id: harrat/qwen/P1/pilot_floresdev/flores/seed42
+model: qwen
+mode: generate
+eval_sets: [flores]
+train_pairs: data/pilot/pairs_flores_dev.jsonl
+splits: data/pilot/assignment.json
+examples: {select: random, k: 3}

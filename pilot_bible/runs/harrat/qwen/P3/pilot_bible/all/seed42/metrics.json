@@ -1,0 +1,27 @@
+{
+ "mode": "generate",
+ "device": "cuda",
+ "load_4bit": true,
+ "model": {
+  "repo": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "licence": "apache-2.0",
+  "gated": false
+ },
+ "index_check": "6369 pool pairs, all from training productions",
+ "lora_modules": {
+  "count": 128,
+  "families": [
+   "down_proj",
+   "gate_proj",
+   "k_proj",
+   "o_proj",
+   "q_proj",
+   "up_proj",
+   "v_proj"
+  ],
+  "trainable_params": 0
+ },
+ "wall_hours": 1.1076864022016526,
+ "peak_gb": 7.231027603149414
+}

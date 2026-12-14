@@ -1,0 +1,13 @@
+{
+ "mode": "generate",
+ "device": "cuda",
+ "load_4bit": true,
+ "model": {
+  "repo": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "licence": "apache-2.0",
+  "gated": false
+ },
+ "wall_hours": 0.19870471391412947,
+ "peak_gb": 4.373480796813965
+}

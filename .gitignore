@@ -1,0 +1,18 @@
+.venv/
+.DS_Store
+__pycache__/
+# the presentation deck is not part of the repository
+slides/
+# LoRA adapters and checkpoints: over GitHub's file size limit
+adapter/
+ckpt*/
+# FLORES-IN text is cited, not redistributed (plan A.15); see README
+data/external/flores_in/*.json
+data/external/flores_in/*.jsonl
+data/pilot/flores_dev/
+data/pilot/pairs_flores_dev.jsonl
+pilot_bible/data/external/
+outputs_flores.jsonl
+# the research plan document is another author's work
+HarRAT_Student_Research_Plan_FINAL.docx
+!data/external/flores_in/FREEZE_REPORT.json

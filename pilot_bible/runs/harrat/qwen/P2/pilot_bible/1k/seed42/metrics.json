@@ -1,0 +1,49 @@
+{
+ "mode": "sft",
+ "device": "cuda",
+ "load_4bit": true,
+ "model": {
+  "repo": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "licence": "apache-2.0",
+  "gated": false
+ },
+ "index_check": "6369 pool pairs, all from training productions",
+ "lora_modules": {
+  "count": 128,
+  "families": [
+   "down_proj",
+   "gate_proj",
+   "k_proj",
+   "o_proj",
+   "q_proj",
+   "up_proj",
+   "v_proj"
+  ],
+  "trainable_params": 84934656
+ },
+ "sft": {
+  "history": [
+   {
+    "step": 500,
+    "dev_loss": 1.4374749660491943
+   },
+   {
+    "step": 1000,
+    "dev_loss": 1.4450300931930542
+   },
+   {
+    "step": 1500,
+    "dev_loss": 1.6117967367172241
+   }
+  ],
+  "selected": 0,
+  "rule": "lowest dev loss",
+  "train_examples": 2000,
+  "train_prompt_tokens": 197827,
+  "train_target_tokens": 109822
+ },
+ "train_hours": 0.550016949309243,
+ "wall_hours": 1.0793710669544008,
+ "peak_gb": 8.96430492401123
+}

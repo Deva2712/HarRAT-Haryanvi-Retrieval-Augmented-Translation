@@ -1,0 +1,5 @@
+run_id: harrat/llama/P2/pilot_bible/1k/seed42
+model: llama
+eval_sets: [test, flores]
+mode: sft
+n_pairs: 1000

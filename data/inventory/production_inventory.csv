@@ -1,0 +1,24 @@
+production_id,title,type,catalogue_url,episode_count,episode_runtime_sum_min,platform_language_tag,subtitle_track_visible,original_language,permission_status,registered_on,notes
+prod01,Jai Hanuman,microdrama,https://www.stage.in/en/haryanvi/microdrama/jai-hanuman-16732,,,,not visible on public page,unknown,not requested,2026-09-23,public page payload has no episode list
+prod02,Anda Gang,movie,https://www.stage.in/en/haryanvi/movie/anda-gang-7011,1,,har,not visible on public page,unknown,not requested,2026-09-23,runtime not in public payload
+prod03,Chidibaaz,movie,https://www.stage.in/en/haryanvi/movie/chidibaaz-14147,1,,har,not visible on public page,unknown,not requested,2026-09-23,runtime not in public payload
+prod04,Daud,movie,https://www.stage.in/en/haryanvi/movie/daud-23627,1,,har,not visible on public page,unknown,not requested,2026-09-23,runtime not in public payload
+prod05,Jholachhap,movie,https://www.stage.in/en/haryanvi/movie/jholachhap-13281,1,,har,not visible on public page,unknown,not requested,2026-09-23,runtime not in public payload
+prod06,Kailasham,movie,https://www.stage.in/en/haryanvi/movie/kailasham-23625,1,,har,not visible on public page,unknown,not requested,2026-09-23,runtime not in public payload
+prod07,Kavi Kasturi,movie,https://www.stage.in/en/haryanvi/movie/kavi-kasturi-17343,1,,har,not visible on public page,unknown,not requested,2026-09-23,runtime not in public payload
+prod08,Kayantar,movie,https://www.stage.in/en/haryanvi/movie/kayantar-14145,1,,har,not visible on public page,unknown,not requested,2026-09-23,runtime not in public payload
+prod09,Muaavja,movie,https://www.stage.in/en/haryanvi/movie/muaavja-12251,1,,har,not visible on public page,unknown,not requested,2026-09-23,runtime not in public payload
+prod10,Saangi,movie,https://www.stage.in/en/haryanvi/movie/saangi-18795,1,,har,not visible on public page,unknown,not requested,2026-09-23,runtime not in public payload
+prod11,Saanwari,movie,https://www.stage.in/en/haryanvi/movie/saanwari-9765,1,,har,not visible on public page,unknown,not requested,2026-09-23,runtime not in public payload
+prod12,The Last Promise,movie,https://www.stage.in/en/haryanvi/movie/the-last-promise-23621,1,,har,not visible on public page,unknown,not requested,2026-09-23,runtime not in public payload
+prod13,12vi Aala Pyar,show,https://www.stage.in/en/haryanvi/show/12vi-aala-pyar-518,1,80,har,not visible on public page,unknown,not requested,2026-09-23,
+prod14,AG OG aur PG,show,https://www.stage.in/en/haryanvi/show/ag-og-aur-pg-16630,20,216,har,not visible on public page,unknown,not requested,2026-09-23,
+prod15,Bachpan Ki Galtiyaan,show,https://www.stage.in/en/haryanvi/show/bachpan-ki-galtiyaan-16668,41,403,har,not visible on public page,unknown,not requested,2026-09-23,
+prod16,Bhairavi,show,https://www.stage.in/en/haryanvi/show/bhairavi-16276,6,173,har,not visible on public page,unknown,not requested,2026-09-23,
+prod17,Chalava,show,https://www.stage.in/en/haryanvi/show/chalava-15609,5,143,har,not visible on public page,unknown,not requested,2026-09-23,
+prod18,Dada Chhoturam,show,https://www.stage.in/en/haryanvi/show/dada-chhoturam-16894,4,62,har,not visible on public page,unknown,not requested,2026-09-23,
+prod19,Dhadaam,show,https://www.stage.in/en/haryanvi/show/dhadaam-566,1,115,har,not visible on public page,unknown,not requested,2026-09-23,
+prod20,Jalebi,show,https://www.stage.in/en/haryanvi/show/jalebi-16924,26,267,har,not visible on public page,unknown,not requested,2026-09-23,
+prod21,Mahapunarjanam - Janmon ki Mahagatha,show,https://www.stage.in/en/haryanvi/show/mahapunarjanam-janmon-ki-mahagatha-15972,26,607,har,not visible on public page,unknown,not requested,2026-09-23,
+prod22,Videshi Bahu 2,show,https://www.stage.in/en/haryanvi/show/videshi-bahu-2-16198,26,587,har,not visible on public page,unknown,not requested,2026-09-23,
+prod23,Vivaah Siddhi,show,https://www.stage.in/en/haryanvi/show/vivaah-siddhi-16688,10,141,har,not visible on public page,unknown,not requested,2026-09-23,

@@ -1,0 +1,164 @@
+[
+ {
+  "run_id": "harrat/gemma/P0/external/flores/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 35.602750252513175,
+  "bleu": 9.254765127797764
+ },
+ {
+  "run_id": "harrat/gemma/P0/external/flores/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 45.80190568099265,
+  "bleu": 20.59826745284884
+ },
+ {
+  "run_id": "harrat/gemma/P1/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 39.24708251871686,
+  "bleu": 11.690876256956951
+ },
+ {
+  "run_id": "harrat/gemma/P1/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 47.72074844208058,
+  "bleu": 23.096003758583265
+ },
+ {
+  "run_id": "harrat/gemma/P3/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 39.66079945702171,
+  "bleu": 12.334080542826916
+ },
+ {
+  "run_id": "harrat/gemma/P3/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 48.50594588394634,
+  "bleu": 23.933203224106467
+ },
+ {
+  "run_id": "harrat/llama/P0/external/flores/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 33.56900928795923,
+  "bleu": 8.882825333366947
+ },
+ {
+  "run_id": "harrat/llama/P0/external/flores/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 41.293485982474984,
+  "bleu": 15.109835988199997
+ },
+ {
+  "run_id": "harrat/llama/P1/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 22.337748814580046,
+  "bleu": 4.5532901383036
+ },
+ {
+  "run_id": "harrat/llama/P1/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 22.63040929484786,
+  "bleu": 5.080551264629926
+ },
+ {
+  "run_id": "harrat/llama/P3/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 23.743044233588854,
+  "bleu": 4.831294271800048
+ },
+ {
+  "run_id": "harrat/llama/P3/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 25.178890215601328,
+  "bleu": 5.211408282306778
+ },
+ {
+  "run_id": "harrat/qwen/P0/external/flores/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 37.52916210545376,
+  "bleu": 10.513633652908036
+ },
+ {
+  "run_id": "harrat/qwen/P0/external/flores/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 45.22666141673707,
+  "bleu": 19.972177458979296
+ },
+ {
+  "run_id": "harrat/qwen/P1/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 39.557645822509265,
+  "bleu": 11.731820274423413
+ },
+ {
+  "run_id": "harrat/qwen/P1/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 47.282940923834516,
+  "bleu": 22.26203589422626
+ },
+ {
+  "run_id": "harrat/qwen/P3/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 39.830657019532765,
+  "bleu": 12.382727572414424
+ },
+ {
+  "run_id": "harrat/qwen/P3/pilot_floresdev/flores/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 47.482538064774296,
+  "bleu": 22.252792040316997
+ }
+]

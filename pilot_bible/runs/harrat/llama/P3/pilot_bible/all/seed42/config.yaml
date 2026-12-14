@@ -1,0 +1,6 @@
+run_id: harrat/llama/P3/pilot_bible/all/seed42
+model: llama
+eval_sets: [test, flores]
+mode: generate
+init: harrat/llama/P2/pilot_bible/all/seed42
+examples: {select: dense, k: 3}

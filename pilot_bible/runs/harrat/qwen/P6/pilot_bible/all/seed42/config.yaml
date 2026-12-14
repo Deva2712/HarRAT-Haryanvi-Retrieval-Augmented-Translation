@@ -1,0 +1,6 @@
+run_id: harrat/qwen/P6/pilot_bible/all/seed42
+model: qwen
+eval_sets: [test, flores]
+mode: sft
+examples: {select: dense, k: 3}
+batch: {micro: 2, accum: 8, gen: 16}

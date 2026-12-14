@@ -1,0 +1,31 @@
+{
+ "note": "pilot: Bible books as productions",
+ "assignment": {
+  "1CO": "train",
+  "1JN": "train",
+  "1PE": "train",
+  "1TH": "train",
+  "1TI": "train",
+  "2CO": "train",
+  "2PE": "train",
+  "2TH": "train",
+  "2TI": "train",
+  "3JN": "train",
+  "ACT": "train",
+  "COL": "train",
+  "EPH": "train",
+  "GAL": "train",
+  "HEB": "dev",
+  "JAS": "train",
+  "JHN": "test",
+  "JUD": "train",
+  "LUK": "train",
+  "MAT": "train",
+  "MRK": "train",
+  "PHM": "train",
+  "PHP": "train",
+  "REV": "train",
+  "ROM": "train",
+  "TIT": "train"
+ }
+}

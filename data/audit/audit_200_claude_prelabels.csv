@@ -1,0 +1,201 @@
+cue_index,claude_quality_flag,claude_garbled_y_n,claude_note
+18,clean,n,"PRE-LABEL by Claude, needs human check."
+106,clean,n,"PRE-LABEL by Claude, needs human check."
+212,minor,n,fragment: PIQA answer stub starting mid-word
+235,minor,n,fragment: one-word PIQA answer
+376,clean,n,"PRE-LABEL by Claude, needs human check."
+638,clean,n,"PRE-LABEL by Claude, needs human check."
+689,clean,n,"PRE-LABEL by Claude, needs human check."
+819,clean,n,"PRE-LABEL by Claude, needs human check."
+869,clean,n,"Standard Hindi sentence, no Haryanvi markers (provenance concern for src_haryanvitts)"
+976,clean,n,"PRE-LABEL by Claude, needs human check."
+1029,clean,n,"PRE-LABEL by Claude, needs human check."
+1041,clean,n,"PRE-LABEL by Claude, needs human check."
+1051,clean,n,"PRE-LABEL by Claude, needs human check."
+1423,clean,n,"PRE-LABEL by Claude, needs human check."
+1501,clean,n,"PRE-LABEL by Claude, needs human check."
+1543,clean,n,"PRE-LABEL by Claude, needs human check."
+1775,clean,n,"PRE-LABEL by Claude, needs human check."
+1832,clean,n,"PRE-LABEL by Claude, needs human check."
+1898,clean,n,"PRE-LABEL by Claude, needs human check."
+1929,clean,n,"PRE-LABEL by Claude, needs human check."
+1986,clean,n,"PRE-LABEL by Claude, needs human check."
+2081,clean,n,"PRE-LABEL by Claude, needs human check."
+2098,clean,n,"PRE-LABEL by Claude, needs human check."
+2168,clean,n,"PRE-LABEL by Claude, needs human check."
+2208,clean,n,"PRE-LABEL by Claude, needs human check."
+2267,clean,n,"PRE-LABEL by Claude, needs human check."
+2279,clean,n,"PRE-LABEL by Claude, needs human check."
+2321,clean,n,"PRE-LABEL by Claude, needs human check."
+2326,clean,n,"PRE-LABEL by Claude, needs human check."
+2339,clean,n,"PRE-LABEL by Claude, needs human check."
+2580,clean,n,"PRE-LABEL by Claude, needs human check."
+2582,clean,n,"PRE-LABEL by Claude, needs human check."
+2614,clean,n,"PRE-LABEL by Claude, needs human check."
+2806,clean,n,"PRE-LABEL by Claude, needs human check."
+2848,clean,n,"PRE-LABEL by Claude, needs human check."
+2978,clean,n,"PRE-LABEL by Claude, needs human check."
+3039,clean,n,"PRE-LABEL by Claude, needs human check."
+3070,clean,n,"PRE-LABEL by Claude, needs human check."
+3090,minor,n,"refrain marker "". . ."""
+3169,clean,n,"PRE-LABEL by Claude, needs human check."
+3176,clean,n,"PRE-LABEL by Claude, needs human check."
+3224,clean,n,"PRE-LABEL by Claude, needs human check."
+3309,clean,n,"PRE-LABEL by Claude, needs human check."
+3349,clean,n,"PRE-LABEL by Claude, needs human check."
+3358,clean,n,"PRE-LABEL by Claude, needs human check."
+3486,clean,n,"PRE-LABEL by Claude, needs human check."
+3580,clean,n,"PRE-LABEL by Claude, needs human check."
+3592,clean,n,"PRE-LABEL by Claude, needs human check."
+3648,clean,n,"PRE-LABEL by Claude, needs human check."
+3655,clean,n,"PRE-LABEL by Claude, needs human check."
+3665,clean,n,"PRE-LABEL by Claude, needs human check."
+3753,clean,n,"PRE-LABEL by Claude, needs human check."
+3965,clean,n,"PRE-LABEL by Claude, needs human check."
+4090,clean,n,"PRE-LABEL by Claude, needs human check."
+4120,clean,n,"PRE-LABEL by Claude, needs human check."
+4207,clean,n,"PRE-LABEL by Claude, needs human check."
+4335,clean,n,"PRE-LABEL by Claude, needs human check."
+4532,clean,n,"PRE-LABEL by Claude, needs human check."
+4572,clean,n,"PRE-LABEL by Claude, needs human check."
+4575,clean,n,"PRE-LABEL by Claude, needs human check."
+4593,clean,n,"PRE-LABEL by Claude, needs human check."
+4681,clean,n,"PRE-LABEL by Claude, needs human check."
+5008,clean,n,"PRE-LABEL by Claude, needs human check."
+5094,clean,n,"PRE-LABEL by Claude, needs human check."
+5182,clean,n,"PRE-LABEL by Claude, needs human check."
+5231,clean,n,"PRE-LABEL by Claude, needs human check."
+5242,clean,n,"PRE-LABEL by Claude, needs human check."
+5293,clean,n,"PRE-LABEL by Claude, needs human check."
+5329,clean,n,"PRE-LABEL by Claude, needs human check."
+5354,clean,n,"PRE-LABEL by Claude, needs human check."
+5410,clean,n,"PRE-LABEL by Claude, needs human check."
+5607,clean,n,"PRE-LABEL by Claude, needs human check."
+5854,clean,n,"PRE-LABEL by Claude, needs human check."
+6012,clean,n,"PRE-LABEL by Claude, needs human check."
+6232,clean,n,"PRE-LABEL by Claude, needs human check."
+6239,clean,n,"PRE-LABEL by Claude, needs human check."
+6278,clean,n,"PRE-LABEL by Claude, needs human check."
+6300,clean,n,"PRE-LABEL by Claude, needs human check."
+6515,clean,n,"PRE-LABEL by Claude, needs human check."
+6517,clean,n,"PRE-LABEL by Claude, needs human check."
+6591,clean,n,"PRE-LABEL by Claude, needs human check."
+6865,clean,n,"PRE-LABEL by Claude, needs human check."
+6913,clean,n,"PRE-LABEL by Claude, needs human check."
+6940,clean,n,"PRE-LABEL by Claude, needs human check."
+6967,clean,n,"PRE-LABEL by Claude, needs human check."
+7020,clean,n,"PRE-LABEL by Claude, needs human check."
+7055,clean,n,"PRE-LABEL by Claude, needs human check."
+7164,clean,n,"PRE-LABEL by Claude, needs human check."
+7186,clean,n,"PRE-LABEL by Claude, needs human check."
+7196,clean,n,"PRE-LABEL by Claude, needs human check."
+7216,clean,n,"PRE-LABEL by Claude, needs human check."
+7223,minor,n,"repeat marker ""॥ 2 ॥"""
+7314,clean,n,"PRE-LABEL by Claude, needs human check."
+7362,clean,n,"PRE-LABEL by Claude, needs human check."
+7467,clean,n,"PRE-LABEL by Claude, needs human check."
+7501,clean,n,"PRE-LABEL by Claude, needs human check."
+7505,clean,n,"PRE-LABEL by Claude, needs human check."
+7540,clean,n,"PRE-LABEL by Claude, needs human check."
+7623,clean,n,"PRE-LABEL by Claude, needs human check."
+7628,minor,n,"doubled danda ""। ।"""
+7798,clean,n,"PRE-LABEL by Claude, needs human check."
+7846,clean,n,"PRE-LABEL by Claude, needs human check."
+7892,clean,n,"PRE-LABEL by Claude, needs human check."
+7962,clean,n,"PRE-LABEL by Claude, needs human check."
+8021,clean,n,"PRE-LABEL by Claude, needs human check."
+8024,clean,n,"PRE-LABEL by Claude, needs human check."
+8081,clean,n,"PRE-LABEL by Claude, needs human check."
+8123,clean,n,"PRE-LABEL by Claude, needs human check."
+8147,clean,n,"PRE-LABEL by Claude, needs human check."
+8185,clean,n,"PRE-LABEL by Claude, needs human check."
+8238,clean,n,"PRE-LABEL by Claude, needs human check."
+8609,clean,n,"PRE-LABEL by Claude, needs human check."
+8630,minor,n,stray closing quote from source
+8667,clean,n,"PRE-LABEL by Claude, needs human check."
+8679,clean,n,"PRE-LABEL by Claude, needs human check."
+8685,clean,n,"PRE-LABEL by Claude, needs human check."
+8743,clean,n,"PRE-LABEL by Claude, needs human check."
+8748,clean,n,"PRE-LABEL by Claude, needs human check."
+8773,clean,n,"PRE-LABEL by Claude, needs human check."
+8845,clean,n,"PRE-LABEL by Claude, needs human check."
+9012,clean,n,"PRE-LABEL by Claude, needs human check."
+9105,clean,n,"PRE-LABEL by Claude, needs human check."
+9108,clean,n,"PRE-LABEL by Claude, needs human check."
+9115,clean,n,"PRE-LABEL by Claude, needs human check."
+9125,clean,n,"PRE-LABEL by Claude, needs human check."
+9127,clean,n,"PRE-LABEL by Claude, needs human check."
+9482,clean,n,no sentence punctuation (source property)
+9606,clean,n,no sentence punctuation (source property)
+9617,clean,n,no sentence punctuation (source property)
+9779,clean,n,no sentence punctuation (source property)
+10076,clean,n,no sentence punctuation (source property)
+10214,clean,n,no sentence punctuation (source property)
+10311,clean,n,no sentence punctuation (source property)
+10336,clean,n,no sentence punctuation (source property)
+10621,clean,n,no sentence punctuation (source property)
+10626,clean,n,no sentence punctuation (source property)
+10827,clean,n,no sentence punctuation (source property)
+11029,clean,n,no sentence punctuation (source property)
+11078,clean,n,no sentence punctuation (source property)
+11118,clean,n,no sentence punctuation (source property)
+11146,clean,n,no sentence punctuation (source property)
+11149,clean,n,no sentence punctuation (source property)
+11270,clean,n,no sentence punctuation (source property)
+11609,clean,n,no sentence punctuation (source property)
+11641,clean,n,no sentence punctuation (source property)
+11763,clean,n,no sentence punctuation (source property)
+11850,clean,n,no sentence punctuation (source property)
+11861,clean,n,no sentence punctuation (source property)
+11894,clean,n,no sentence punctuation (source property)
+11954,clean,n,no sentence punctuation (source property)
+12130,clean,n,no sentence punctuation (source property)
+12236,clean,n,no sentence punctuation (source property)
+12252,clean,n,no sentence punctuation (source property)
+12403,clean,n,no sentence punctuation (source property)
+12433,clean,n,no sentence punctuation (source property)
+12449,clean,n,no sentence punctuation (source property)
+12455,clean,n,no sentence punctuation (source property)
+12504,clean,n,no sentence punctuation (source property)
+12608,clean,n,no sentence punctuation (source property)
+12964,clean,n,no sentence punctuation (source property)
+13074,clean,n,no sentence punctuation (source property)
+13087,clean,n,no sentence punctuation (source property)
+13145,clean,n,no sentence punctuation (source property)
+13193,clean,n,no sentence punctuation (source property)
+13338,clean,n,no sentence punctuation (source property)
+13470,clean,n,no sentence punctuation (source property)
+13746,clean,n,no sentence punctuation (source property)
+13824,clean,n,no sentence punctuation (source property)
+13825,clean,n,no sentence punctuation (source property)
+13833,clean,n,no sentence punctuation (source property)
+13848,clean,n,no sentence punctuation (source property)
+13865,clean,n,no sentence punctuation (source property)
+13879,clean,n,no sentence punctuation (source property)
+14038,clean,n,no sentence punctuation (source property)
+14124,clean,n,no sentence punctuation (source property)
+14246,clean,n,no sentence punctuation (source property)
+14355,clean,n,no sentence punctuation (source property)
+14700,clean,n,no sentence punctuation (source property)
+14719,clean,n,no sentence punctuation (source property)
+14794,clean,n,no sentence punctuation (source property)
+14857,clean,n,no sentence punctuation (source property)
+14867,clean,n,no sentence punctuation (source property)
+15035,clean,n,no sentence punctuation (source property)
+15054,clean,n,no sentence punctuation (source property)
+15147,clean,n,no sentence punctuation (source property)
+15159,clean,n,no sentence punctuation (source property)
+15303,clean,n,no sentence punctuation (source property)
+15337,clean,n,no sentence punctuation (source property)
+15488,clean,n,no sentence punctuation (source property)
+15498,clean,n,no sentence punctuation (source property)
+15574,clean,n,no sentence punctuation (source property)
+15906,clean,n,no sentence punctuation (source property)
+15924,clean,n,no sentence punctuation (source property)
+16010,clean,n,no sentence punctuation (source property)
+16171,clean,n,no sentence punctuation (source property)
+16358,clean,n,no sentence punctuation (source property)
+16403,clean,n,no sentence punctuation (source property)
+16559,clean,n,no sentence punctuation (source property)
+16635,clean,n,no sentence punctuation (source property)
+16696,clean,n,no sentence punctuation (source property)

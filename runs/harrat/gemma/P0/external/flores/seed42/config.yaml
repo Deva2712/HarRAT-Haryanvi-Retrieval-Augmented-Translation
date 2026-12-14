@@ -1,0 +1,5 @@
+# Zero-shot baseline on the frozen external set only (plan A.9). Written 2026-12-13; same settings as the Qwen run of 2026-12-12.
+run_id: harrat/gemma/P0/external/flores/seed42
+model: gemma
+mode: generate
+eval_sets: [flores]

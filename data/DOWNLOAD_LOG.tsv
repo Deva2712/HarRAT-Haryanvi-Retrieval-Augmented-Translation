@@ -1,0 +1,14 @@
+local_path	repo	revision	remote_path	downloaded_utc
+data/raw/src_hindialect/train.parquet	mteb/HinDialectClassification	d0f2bcfcaa7487d7dd27298917bf8daf773ceb91	data/train-00000-of-00001.parquet	2026-09-23T04:07:58Z
+data/raw/src_hindialect/test.parquet	mteb/HinDialectClassification	d0f2bcfcaa7487d7dd27298917bf8daf773ceb91	data/test-00000-of-00001.parquet	2026-09-23T04:08:03Z
+data/raw/src_hindialect/README.md	mteb/HinDialectClassification	d0f2bcfcaa7487d7dd27298917bf8daf773ceb91	README.md	2026-09-23T04:08:04Z
+data/raw/src_globalpiqa/nonparallel_bgc_deva.tsv	mrlbenchmarks/global-piqa-nonparallel	6777742fa3634c0583cda3b7f8a482ea7b1b0937	data/nonparallel_bgc_deva.tsv	2026-09-23T04:08:06Z
+data/raw/src_globalpiqa/README.md	mrlbenchmarks/global-piqa-nonparallel	6777742fa3634c0583cda3b7f8a482ea7b1b0937	README.md	2026-09-23T04:08:08Z
+data/raw/src_haryanvitts/metadata.csv	ankitdhiman/haryanvi-tts	c00a2fd95797a150bc900754023948f7a43e71bd	metadata.csv	2026-09-23T04:08:10Z
+data/raw/src_snowmountain/all_verses.tar.gz	bridgeconn/snow-mountain	b7847b743802d8a438e291f05919f85f75b56dc3	data/cleaned/haryanvi/all_verses.tar.gz	2026-09-23T04:08:13Z
+data/raw/src_snowmountain/README.md	bridgeconn/snow-mountain	b7847b743802d8a438e291f05919f85f75b56dc3	README.md	2026-09-23T04:08:15Z
+data/external/flores_in/flores_en_bgc_test.json	google/IndicGenBench_flores_in	f8650438298df086750ff4973661bb58a201a5ee	flores_en_bgc_test.json	2026-09-23T04:08:17Z
+data/external/flores_in/flores_en_hi_test.json	google/IndicGenBench_flores_in	f8650438298df086750ff4973661bb58a201a5ee	flores_en_hi_test.json	2026-09-23T04:08:19Z
+data/external/flores_in/README.md	google/IndicGenBench_flores_in	f8650438298df086750ff4973661bb58a201a5ee	README.md	2026-09-23T04:08:20Z
+data/raw/src_globalpiqa_parallel/parallel_bgc_deva.tsv	mrlbenchmarks/global-piqa-parallel	b0b18516a8bc2cb1106bce3dd4db32848ca715ea	data/parallel_bgc_deva.tsv	2026-10-09T17:12:51Z
+data/raw/src_globalpiqa_parallel/README.md	mrlbenchmarks/global-piqa-parallel	b0b18516a8bc2cb1106bce3dd4db32848ca715ea	README.md	2026-10-09T17:12:51Z

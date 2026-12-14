@@ -1,0 +1,6 @@
+run_id: harrat/gemma/P3/pilot_bible/all/seed42
+model: gemma
+eval_sets: [test, flores]
+mode: generate
+init: harrat/gemma/P2/pilot_bible/all/seed42
+examples: {select: dense, k: 3}

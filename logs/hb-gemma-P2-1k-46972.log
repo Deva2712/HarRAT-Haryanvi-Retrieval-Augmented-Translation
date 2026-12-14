@@ -1,0 +1,15 @@
+QUOTA: account 30066 MB of 51200, harrat 355 MB
+torch 2.11.0+cu126 cuda available True
+QUOTA: account 30066 MB of 51200, harrat 355 MB
+== configs/pilot_bible/gemma/P2__pilot_bible__1k.yaml 2026-12-13 15:43:40
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [01:08<01:08, 68.23s/it]Fetching 2 files: 100%|██████████| 2/2 [01:14<00:00, 31.57s/it]Fetching 2 files: 100%|██████████| 2/2 [01:14<00:00, 37.07s/it]
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<03:18,  4.43it/s]Loading weights:   2%|▏         | 18/883 [00:00<00:12, 67.56it/s]Loading weights:   6%|▋         | 56/883 [00:00<00:04, 173.49it/s]Loading weights:  11%|█         | 94/883 [00:00<00:03, 237.46it/s]Loading weights:  14%|█▍        | 122/883 [00:00<00:03, 243.17it/s]Loading weights:  18%|█▊        | 160/883 [00:00<00:02, 278.28it/s]Loading weights:  22%|██▏       | 198/883 [00:00<00:02, 303.61it/s]Loading weights:  26%|██▌       | 230/883 [00:00<00:02, 302.40it/s]Loading weights:  30%|██▉       | 264/883 [00:01<00:02, 308.10it/s]Loading weights:  34%|███▍      | 302/883 [00:01<00:01, 321.55it/s]Loading weights:  38%|███▊      | 335/883 [00:01<00:01, 318.31it/s]Loading weights:  42%|████▏     | 368/883 [00:01<00:01, 310.06it/s]Loading weights:  46%|████▌     | 406/883 [00:01<00:01, 323.50it/s]Loading weights:  50%|████▉     | 439/883 [00:01<00:01, 318.56it/s]Loading weights:  66%|██████▋   | 585/883 [00:01<00:00, 640.54it/s]Loading weights:  84%|████████▍ | 743/883 [00:01<00:00, 908.58it/s]Loading weights: 100%|██████████| 883/883 [00:01<00:00, 461.20it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  25%|██▌       | 2/8 [00:00<00:00,  9.06it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  3.88it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  4.05it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  29%|██▊       | 2/7 [00:00<00:00,  8.91it/s]Fetching 7 files: 100%|██████████| 7/7 [00:02<00:00,  3.26it/s]Fetching 7 files: 100%|██████████| 7/7 [00:02<00:00,  3.44it/s]
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+completed: harrat/gemma/P2/pilot_bible/1k/seed42
+RUN configs/pilot_bible/gemma/P2__pilot_bible__1k.yaml EXIT 0
+8 result rows -> /dgxa_home/DGX_USER/harrat/pilot_bible/results/auto.json
+SCRATCH USED (deleted now): 15G	/tmp/harrat_DGX_USER_46972
+QUOTA: account 30524 MB of 51200, harrat 813 MB
+JOB END 2026-12-13 16:46:55
