@@ -244,6 +244,22 @@ One seed, unreviewed negatives: a pilot observation, not a finding.
 Still on the DGX at 23:34: Llama P4 running (47151, started 23:29), then 47152 Qwen P5, 47153 Llama P7,
 47154 Qwen P7, 47155 Gemma P6, 47156 Llama P6, 47157 Gemma P5, 47158 Llama P5. Account 32.5 GB of 51.2. Revised
 estimate from the measured times (P5 has never run): all done around 14:00 on 17 December.
+
+Colab route, prepared 2026-12-15 23:55 at the user's request (presentation on the morning of 16 December),
+**not run yet**: `jobs/colab_run.py` and the notebooks `jobs/colab_A.ipynb` (Gemma P6, Gemma P5, Qwen P7) and
+`jobs/colab_B.ipynb` (Llama P6, Llama P5, Llama P7) run the same configs with the same code, pins and 4-bit setup
+on a Colab GPU; finished runs go to the user's Google Drive. Checked on the Mac: the FLORES pairs rebuilt from the
+pinned release equal the frozen file (1,012 pairs); the runner skips a finished run and packs results without
+adapters. Not checked: anything on a Colab GPU (install, speed, memory). These runs duplicate jobs still queued on
+the DGX; whichever copy is used must be named with its GPU. The Mac itself was ruled out: Ollama cannot train, the
+home link fetched the first base model at 0.5 to 1.7 MB/s, and the speed test was stopped before it produced a number.
+
+Deck rebuilt 2026-12-16 00:12 (`slides/make_deck.py`, 14 slides): new slide 11 with the finished later-stage pilots
+(P0, P2, P4, P6, P7 on the Bible test and on FLORES-IN; a dash for runs not finished), slide 4 status line and the
+notes of slides 4 and 10 updated. New count from the output files: with examples in the prompt during training,
+1 (Qwen P6) and 0 (Gemma P7) of 1,012 FLORES outputs begin with a training verse, against 135 and 180 in P3.
+The generator reads the scores from files, so re-running it after a merge fills in further runs. Not rendered:
+no LibreOffice on the Mac; file validation passed and text fit was measured with the fonts.
 `jobs/sync_from_dgx.sh` keeps a P2 or P6 adapter on the DGX until the P4 or P5 run that starts from it is done,
 never overwrites an adapter already on the Mac, and resumes an interrupted copy.
 
