@@ -17,11 +17,13 @@ rsync -a -e "$SSH" --relative --exclude 'adapter/' --exclude 'ckpt*/' \
 for a in $(remote 'cd ~/harrat && find . -type d -name adapter -path "*/runs/*"'); do
   d=${a%/adapter}
   remote "test -f ~/harrat/$d/DONE" || continue
-  rsync -a -e "$SSH" --relative "$R:harrat/$a" . || continue
+  # --ignore-existing: an adapter can now sit on both sides (copied back for P4); never let a DGX copy overwrite the Mac's
+  rsync -a --ignore-existing --partial-dir=.rsync-partial -e "$SSH" --relative "$R:harrat/$a" . || continue
   there=$(remote "cd ~/harrat/$a && sha256sum * | sort"); here=$(cd "$a" && shasum -a 256 * | sort)
   [ -n "$there" ] && [ "$there" = "$here" ] || { echo "MISMATCH, kept on DGX: $a"; continue; }
-  case $d in */P2/pilot_bible/all/*)        # the plain fine-tune is the starting point of P3: keep it until P3 is done
-    remote "test -f ~/harrat/${d/P2/P3}/DONE" || { echo "verified, kept on DGX for P3: $a"; continue; };; esac
+  # P2 is the starting point of P4 and P6 of P5 (DPO pilot): keep each on the DGX until the run that starts from it is done
+  case $d in */P2/pilot_bible/all/*) next=${d/P2/P4};; */P6/pilot_bible/all/*) next=${d/P6/P5};; *) next=;; esac
+  [ -n "$next" ] && ! remote "test -f ~/harrat/$next/DONE" && { echo "verified, kept on DGX as the start of $next: $a"; continue; }
   remote "rm -rf ~/harrat/$a" && echo "verified and deleted on DGX: $a ($(du -sh "$a" | cut -f1) now on the Mac)"
 done
 echo "finished runs on the Mac: $(find runs pilot_bible/runs -name DONE 2>/dev/null | wc -l | tr -d ' ')"

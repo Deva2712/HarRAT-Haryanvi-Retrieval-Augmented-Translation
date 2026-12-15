@@ -1,0 +1,6 @@
+run_id: harrat/gemma/P4/pilot_bible/all/seed42
+model: gemma
+eval_sets: [test, flores]
+mode: dpo
+init: harrat/gemma/P2/pilot_bible/all/seed42
+batch: {micro: 2, accum: 8, gen: 16}

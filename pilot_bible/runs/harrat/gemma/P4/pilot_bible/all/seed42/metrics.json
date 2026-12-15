@@ -1,0 +1,62 @@
+{
+ "mode": "dpo",
+ "device": "cuda",
+ "load_4bit": true,
+ "model": {
+  "repo": "google/gemma-3-4b-it",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "licence": "gemma",
+  "gated": "manual",
+  "input": "text-only"
+ },
+ "index_check": "6369 pool pairs, all from training productions",
+ "lora_modules": {
+  "count": 238,
+  "families": [
+   "down_proj",
+   "gate_proj",
+   "k_proj",
+   "o_proj",
+   "q_proj",
+   "up_proj",
+   "v_proj"
+  ],
+  "trainable_params": 119209984
+ },
+ "dpo": {
+  "start": {
+   "pref_acc": 0.975,
+   "dev_chrf": 39.30581088153121,
+   "loss": 0.6931471824645996
+  },
+  "history": [
+   {
+    "step": 200,
+    "pref_acc": 1.0,
+    "dev_chrf": 38.500009561057205
+   },
+   {
+    "step": 400,
+    "pref_acc": 1.0,
+    "dev_chrf": 38.96342218172106
+   },
+   {
+    "step": 600,
+    "pref_acc": 1.0,
+    "dev_chrf": 39.136756758950725
+   },
+   {
+    "step": 800,
+    "pref_acc": 1.0,
+    "dev_chrf": 38.98318331117434
+   }
+  ],
+  "pref_train": 1600,
+  "pref_dev": 200,
+  "rule": "best dev preference accuracy with dev chrF++ drop <= 1 point",
+  "selected": 0
+ },
+ "train_hours": 0.5410655312405692,
+ "wall_hours": 1.3331516179773542,
+ "peak_gb": 9.25062608718872
+}

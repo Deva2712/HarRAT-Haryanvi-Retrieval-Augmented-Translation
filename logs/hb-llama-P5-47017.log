@@ -1,0 +1,7 @@
+QUOTA: account 30552 MB of 51200, harrat 840 MB
+error: Request failed after 3 retries in 44.4s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+STOP: install failed

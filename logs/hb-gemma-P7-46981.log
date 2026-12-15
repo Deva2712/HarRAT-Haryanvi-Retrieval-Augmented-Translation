@@ -1,0 +1,7 @@
+QUOTA: account 30552 MB of 51200, harrat 840 MB
+error: Request failed after 3 retries in 44.7s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/9d/dc/62d62eb4f91eb721bcf46da51b13e9872ccd8fa7e60eb8ba7b7baeac72c6/cuda_bindings-12.9.7-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/9d/dc/62d62eb4f91eb721bcf46da51b13e9872ccd8fa7e60eb8ba7b7baeac72c6/cuda_bindings-12.9.7-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+STOP: install failed

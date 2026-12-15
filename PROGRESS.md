@@ -1,6 +1,6 @@
 # HarRAT: phase-wise progress
 
-Updated 2026-12-14 (11:00). Every number below comes from a file on disk; the file is named next to it.
+Updated 2026-12-15 (23:45). Every number below comes from a file on disk; the file is named next to it.
 Phases follow the research plan (HarRAT_Student_Research_Plan_FINAL.docx), Section 5 and Appendix A.12.
 
 ## Where we are
@@ -9,7 +9,9 @@ Phases follow the research plan (HarRAT_Student_Research_Plan_FINAL.docx), Secti
 has been run. We are still in Phase 1 (data acquisition): the trainable pool is **0 words** against the plan's 250,000-word minimum, and nothing on
 disk changed between 2026-10-09 and 2026-12-12 (Vaani gate not accepted, 0 of 200 audit labels, no Hugging Face
 or Gemini / Vertex AI credentials). A GPU is now available (DGX, below); the STAGE request was dropped (below). Hugging Face was searched again on
-2026-12-12: no new Haryanvi dataset.
+2026-12-12: no new Haryanvi dataset. On 2026-12-14 four named sources were checked (section "Four named sources
+checked" below): one is new and worth requesting, the LDC-IL Haryanvi Parallel Text Corpus (5,332 human-translated
+sentences, by application only). It is not on disk, so the pool is still 0.
 
 What did change on 2026-12-12: **the code for phases 5 to 12 now exists and the whole chain, phases 3 to 12, runs
 end to end on a toy corpus** (`scripts/dryrun.py`): 36 run configs (P0 to P7, the SFT curve, the ablations),
@@ -95,8 +97,16 @@ not enter the paper tables.** Results so far are in "Pilot results" just below.
 | Few-shot | FLORES-IN dev split (997 pairs) as prompt examples only; nothing trained on it | A.9: the dev split is not used at all | P1 (random 3-shot), P3-style (retrieved 3-shot, no fine-tuning) | `scripts/pilot_fewshot.py`, `configs/pilot/`, runs under ablation `pilot_floresdev` |
 | Bible fine-tuning | Haryanvi New Testament (Snow Mountain) paired by verse number with the Hindi Indian Revised Version (eBible.org hin2017, CC-BY-SA 4.0): 7,702 verses joined, 173 dropped by a length filter, 6,369 train / 282 dev (Hebrews) / 500 test (John) | A.1: the Bible is translated text in biblical register and stays out of training | P2 on 1,000 pairs, P2 on all pairs, P3, P6, P7 | `scripts/pilot_bible.py`, `pilot_bible/` (its own project root), `configs/pilot_bible/` |
 
-Not possible even as a pilot: **P4 and P5 (DPO)**. Preference records need the reviewed word list or Gemini, and
-neither exists.
+**P4 and P5 (DPO)** cannot run the plan's way even as a pilot: preference records need the reviewed word list and
+Gemini, and neither exists. On 2026-12-14 a rougher pilot was queued at the user's request (`scripts/pilot_prefs.py`):
+one negative type only, `model_mined`. Chosen = the Haryanvi Bible verse; rejected = what a model wrote zero-shot for
+the same Hindi verse (2,000 training verses, the three models take turns, empty or correct outputs dropped, then the
+plan's 80 / 10 / 10 split). No validator, no review (breaks A.6): a rejected line may be acceptable Haryanvi. P4 starts
+from each model's all-pairs P2 adapter, P5 from its P6 adapter; micro-batch 2 x 8 (P4) and 1 x 16 (P5), because DPO
+scores two answers per record on a 20 GB GPU slice. The mining run also gives the missing zero-shot score on the
+Bible test set. Jobs (resubmitted 2026-12-15): 47148 mining, 47149 to 47151 P4 (the first one builds the records),
+47152, 47157 and 47158 P5. **Mining and P4 for Qwen and Gemma ran on 2026-12-15 (results in the queue notes
+below); Llama P4 and all P5 not yet.**
 
 DGX queue (borrowed account, one GPU at a time, so the jobs run one after another): 46970 few-shot pilot, then
 46971 to 46973 (P2 on 1,000 pairs: Qwen, Gemma, Llama), 46974 to 46976 (P2 on all pairs, then P3), 46977 to 46979
@@ -158,8 +168,84 @@ the output files; no further analysis done. P6 and P7 train with examples in the
 that fixes it. All-pairs training took 2.72 / 2.15 / 2.35 hours (2.85 to 3.61 with evaluation), peak 9.0 / 8.8 /
 6.8 GB; dev loss was lowest after epoch 1 for all three (Qwen 1.263, Gemma 1.783, Llama 1.086).
 
-Queue at 2026-12-14, 10:45: job 46977 (Qwen P6) running since 06:14; 46978 to 46982 (Gemma P6, Llama P6, then P7
-for the three models) waiting.
+Queue at 2026-12-14, 17:30: Qwen P6 (job 46977) finished at 15:00, exit 0, 8 h 45 min (7.52 h training, peak
+10.9 GB, dev loss lowest after epoch 1: 1.280, 1.281, 1.339). chrF++ Hindi to Haryanvi / Haryanvi to Hindi: Bible
+test 61.4 / 66.9, FLORES-IN 27.1 / 42.0 (`pilot_bible/results/auto.json`).
+From 15:00 `uv pip` on the compute node timed out on files.pythonhosted.org, while curl, urllib and pip on the same
+node answered in 0.1 s (IPv4 fine, IPv6 unreachable; cause on the university network, not confirmed further). The
+twelve jobs waiting behind Qwen P6 (46978 to 46982, 47011 to 47017) each failed within a minute at the install step;
+no run started, nothing lost. A resubmitted chain (47049 to 47060) sat in the new install retry: 16 failed attempts
+in 90 minutes. `jobs/dgx_run.sh` now (a) installs with pip, uv only creates the environment, (b) retries a failed
+install every 5 minutes for up to 2 hours, (c) re-runs a run that failed with a network error, up to 6 times,
+(d) sets HF_HUB_DISABLE_XET=1. **The pip install has not run on the DGX yet.** Chain resubmitted at 17:23:
+47068 Gemma P6, 47069 Llama P6, 47070 to 47072 P7 (Qwen, Gemma, Llama), 47073 mining for the DPO pilot,
+47074 to 47076 P4, 47077 to 47079 P5.
+**Waiting for a GPU:** cancelling 47049 freed the 20 GB slice we had held since 13 December and a scholar's job
+(47066, 12 h limit) took it at once. All four `a100_3g.20gb` slices are now held by scholar jobs; ours is first in
+line among student jobs and starts when 47066 ends, at the latest about 05:20 on 15 December.
+
+Queue at 2026-12-15, 11:50: **no run finished overnight; still 19 finished runs.** The GPU came at 05:23, but jobs
+47068 (Gemma P6), 47069 (Llama P6) and 47070 (Qwen P7) each failed at the install step after 2 hours of retries
+(exit 4), 6 hours of GPU time lost. Two causes:
+1. My mistake in the 14 December script change: `python -m ensurepip -q` (ensurepip has no `-q`). It failed the same
+   way 24 times per job. Fixed (`>/dev/null`), and the install loop now retries only when the output shows a network
+   error; anything else stops at once.
+2. The real network fault, measured on dgxa at 11:45: Python 3.13 from uv (OpenSSL 3.5.8) times out in the TLS
+   handshake to pypi.org and files.pythonhosted.org with its default key-exchange groups, and connects in under
+   0.1 s when limited to X25519 (same Python, same minute; curl with the system OpenSSL 3.0.2 also connects).
+   download.pytorch.org, huggingface.co and github.com connected either way. Why this started on 14 December is not
+   known. `jobs/dgx_run.sh` now writes an OpenSSL config with `Groups = X25519:P-256:P-384` and exports
+   `OPENSSL_CONF`. Whether this also explains the `uv pip` time-outs was not checked.
+Job 47071 (Gemma P7) started at 11:24 with the old script. To keep the GPU it was not cancelled: the two fixes were
+applied to its own Python copy in node-local scratch (`ensurepip/__init__.py` accepts `-q`; `ssl.py` sets X25519 on
+every context). At 11:49 its pip install was downloading (5.2 GB in the environment). The eleven jobs behind it
+were cancelled while pending and resubmitted with the fixed script, in a new order so that the short DPO pilot runs
+first: 47148 mining, 47149 to 47151 P4 (Qwen, Gemma, Llama), 47152 Qwen P5, 47153 Llama P7, 47154 Qwen P7,
+47155 Gemma P6, 47156 Llama P6, 47157 Gemma P5, 47158 Llama P5. Job 47071 passed its install at 11:50
+(`torch 2.11.0+cu126 cuda available True`) and is training Gemma P7. The new script's install part was run once on
+dgxa in a separate scratch folder at 11:52: exit 0 in 4 min 11 s, GPU visible. **No DPO run has run on the DGX yet.**
+
+**From 2026-12-15, about 12:30, nobody on the project can reach the DGX** (campus network only; the user has left
+campus). The queue runs unattended; a failed job cannot be fixed or resubmitted. Because nothing can be pulled to
+the Mac, the job guard for `~/harrat` was raised from 6 GB to 9 GB (11 queued adapters, about 4.5 GB, on top of
+1.5 GB; the 44 GB account guard is unchanged; account at 31.2 GB of 51.2). The Hugging Face token must stay valid
+until the last job ends. Estimate (mine; P7, P4 and P5 have never run): Gemma P7 until about 20:00 on 15 December,
+mining and P4 by about 02:00 on 16 December, Qwen P5 about 04:30, everything about 16:00 to 18:00 on 17 December.
+Each job change is a point where another user's job can take the GPU slice; that would add up to that job's limit.
+A friend on campus can fetch the results (scores and outputs, about 7 MB, adapters left out):
+`ssh <account>@<login node> "cd ~/harrat && tar czf results.tar.gz --exclude=adapter pilot_bible registry logs"`
+then `scp <account>@<login node>:harrat/results.tar.gz .`
+
+**This Mac (M4 Pro, 24 GB) cannot do the remaining runs.** Ollama runs all three models for translation only
+(Llama 3.2 3B is installed; a different 4-bit format, so scores are not comparable with the DGX ones) and cannot
+fine-tune. `scripts/run.py` stops on a machine without CUDA when 4-bit is on (plan Section 7). All 14 remaining
+runs are fine-tuning runs or feed one, so all of them stay on the DGX, for all three models.
+
+Queue at 2026-12-15, 23:45: **25 finished runs on the Mac, 8 to go.** A friend on campus downloaded the results at
+23:38 (archive without adapters, 12 MB); six new runs merged, all exit 0. chrF++ hi→har / har→hi from
+`pilot_bible/results/auto.json`:
+
+| Run | Bible test | FLORES-IN | Notes |
+|---|---|---|---|
+| Zero-shot, Qwen (mining run) | 21.1 / 30.0 | not scored | 2,000 training verses mined, 35 min |
+| Zero-shot, Gemma (mining run) | 21.1 / 30.1 | not scored | 29 min |
+| Zero-shot, Llama (mining run) | 17.2 / 27.2 | not scored | 38 min |
+| Gemma P7 (job 47071) | 59.2 / 64.4 | 27.9 / 38.3 | 6.42 h wall, epoch 1 selected (dev loss 1.792 / 1.798 / 1.920); Gemma P2-all: 60.4 / 65.0 and 26.0 / 37.4 |
+| Qwen P4 (job 47149) | 60.8 / 67.7 | 24.2 / 41.1 | 1.93 h wall; Qwen P2-all: 61.0 / 68.2 and 29.7 / 42.4 |
+| Gemma P4 (job 47150) | 60.6 / 65.5 | 21.7 / 38.1 | 1.33 h wall; Gemma P2-all: 60.4 / 65.0 and 26.0 / 37.4 |
+
+DPO pilot, first real runs. Preference records (`pilot_bible/data/prefs/PILOT_REPORT.json`): 2,000 kept of 2,000
+(none empty, none equal to the reference), 1,600 / 200 / 200; in 580 of them the rejected line is the Hindi input
+copied; chrF++ of rejected against chosen 20.1. The starting P2 adapters already prefer the Bible verse on the dev
+records (preference accuracy 0.97 Qwen, 0.975 Gemma), so there was little left to learn: 1.0 at the first check
+(step 200), which the rule selected for both (dev chrF++ drop 0.69 and 0.81, inside the 1-point limit). Against the
+P2 adapter each started from: Bible test within 0.5 points, FLORES-IN hi→har lower by 5.5 (Qwen) and 4.3 (Gemma).
+One seed, unreviewed negatives: a pilot observation, not a finding.
+Still on the DGX at 23:34: Llama P4 running (47151, started 23:29), then 47152 Qwen P5, 47153 Llama P7,
+47154 Qwen P7, 47155 Gemma P6, 47156 Llama P6, 47157 Gemma P5, 47158 Llama P5. Account 32.5 GB of 51.2. Revised
+estimate from the measured times (P5 has never run): all done around 14:00 on 17 December.
+`jobs/sync_from_dgx.sh` keeps a P2 or P6 adapter on the DGX until the P4 or P5 run that starts from it is done,
+never overwrites an adapter already on the Mac, and resumes an interrupted copy.
 
 Storage: models and the Python environment stay in the node's `/tmp`. Each fine-tuned run leaves one adapter of
 about 340 MB in the account (12 in all, about 4 GB if none were ever pulled; the account was at 29.7 GB). **Run
@@ -319,6 +405,42 @@ Choices made where the plan is silent, for the supervisor to confirm before the 
 4. `scripts/freeze_flores.py` fixed so it can rewrite its own read-only report; re-run, still 0 overlap.
 5. Inventory rebuilt. Note: re-ingesting shifted `cue_index` values in `cues.jsonl` (new source inserted);
    `audit_200.csv` is matched by content, not index, so the sheet stays valid.
+
+## Four named sources checked (2026-12-14)
+
+Asked by the user. Two were already on record, two were not. Nothing was downloaded into the project; only public
+catalogue pages, cards, one public sample file and one public terms PDF were read.
+
+| # | Source | Checked before? | What it is | Verdict |
+|---|---|---|---|---|
+| 1 | LDC-IL Haryanvi Parallel Text Corpus (data.ldcil.org, catalogue LDCIL-409, ISBN 978-81-69099-31-8, listed 2026-09-15) | **No. Missed**: the 2026-10-09 and 2026-12-12 searches did not cover the LDC-IL portal | 5,332 sentences / phrases, 32,885 Haryanvi words, aligned by sentence number with English and 146 Indian mother tongues, Hindi among them. Short everyday sentences taken from grammar books and translated into Haryanvi by named contributors (159 grammatical categories) | **Real and useful, but not obtainable by download.** See below |
+| 2 | `shivansh012/haryanvi-dataset` (Hugging Face) | Yes (2026-09-23, `TERMS_NOTE.md`) | Re-read 2026-12-14: 2,491 train + 277 test rows of `input_features` (float arrays) and `labels` (token ids): Whisper training features, no text column, 2.66 GB, **still no licence** | Excluded, unchanged |
+| 3 | `mteb/HinDialectClassification` | Yes: on disk since 2026-09-23 as `src_hindialect` | Its Haryanvi part is folk songs: 45,986 words in our count | Already counted in "Words on disk". Songs stay out of conversational training (plan A.1). Could serve later as look-alike-dialect negatives; not needed now |
+| 4 | "Regional Dialect Synthesis Pipeline", 5,594 Hindi-Haryanvi pairs (GitHub `SatyamDevX/Group-12-DS-and-AI-Lab-Project`, data at Hugging Face `Satyam-Srivastava/RDS`, Apache-2.0) | **No** (the Hugging Face search by "haryanvi" does not return it: the dataset is named RDS and tagged Hindi) | A student course project. By its own Milestone 2 report: **5,000 pairs were written by Gemini** and 594 come from Google's XOR-QA-IN Haryanvi dev file with the Hindi side made by Google Translate. Its audio is `ankitdhiman/haryanvi-tts`, which we already hold | **Not usable as authentic Haryanvi.** Model-written Haryanvi is the Hindi-contaminated text this study measures; the 594 are a benchmark dev set |
+
+**LDC-IL detail** (the only one that changes anything):
+- It is translated text, so under plan A.1 it would be tagged `original_language = adapted`, like the Bible. It does
+  **not** count toward the 250,000-word authentic conversational pool, and it is 32,885 words in any case.
+- It is still the best Hindi-Haryanvi parallel set found: 5,332 human-made pairs of everyday sentences (the public
+  50-sentence sample reads as plain spoken Haryanvi, e.g. "बालक घरा कोण्या" for "बच्चा घर पर नहीं है"). It would
+  cover the 1k to 5k points of the fine-tuning curve far better than Bible verses.
+- **Access is by application, not download.** Register on the portal as a non-commercial user with an ID, sign the
+  7-page undertaking on every page, have it countersigned and sealed by the Head of Department with a forwarding
+  letter, and post hard copies to CIIL, Mysuru. Approval takes at least 10 working days after the papers arrive.
+  List price Rs 14,790 per language component (Haryanvi and Hindi are two components); the FAQ says some datasets are
+  free to research students of recognised Indian institutions, and the portal says to ignore the bill amount on a
+  non-commercial request. Whether this corpus is free is not stated: ask before paying.
+- **Terms that bind us** (non-commercial undertaking, read 2026-12-14): non-profit research only; no redistribution
+  of the data **or of any work derived from it** without LDC-IL's prior permission (clauses 2.xi and 3.i); not to be
+  used in any computer application (2.viii); destroy on leaving the institution. So results could be reported in the
+  paper, but the text could not go in the GitHub repo and an adapter trained on it could not be released without
+  asking LDC-IL.
+- **Timing:** 10 working days after posting lands at or after the DGX account's expiry on 2026-12-31. Applying
+  only makes sense if the DGX account is extended or another GPU is found.
+
+**By-product:** Google's IndicGenBench (the source of our frozen FLORES-IN test set) also has Haryanvi in XOR-QA-IN
+(train / dev / test, licence tag MIT) and CrossSum-IN (train / dev / test, CC-BY-NC-SA 4.0). Both are human
+translations from English, small, and made as benchmarks. Not downloaded, not inspected.
 
 ## Data-source search results (2026-10-09)
 

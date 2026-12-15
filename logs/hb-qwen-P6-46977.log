@@ -17,3 +17,9 @@ QUOTA: account 30594 MB of 51200, harrat 883 MB
 Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  25%|██▌       | 2/8 [00:00<00:00,  8.33it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  4.22it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  4.38it/s]
 Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5998.88it/s]
 [transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+completed: harrat/qwen/P6/pilot_bible/all/seed42
+RUN configs/pilot_bible/qwen/P6__pilot_bible__all.yaml EXIT 0
+40 result rows -> /dgxa_home/DGX_USER/harrat/pilot_bible/results/auto.json
+SCRATCH USED (deleted now): 18G	/tmp/harrat_DGX_USER_46977
+QUOTA: account 30552 MB of 51200, harrat 840 MB
+JOB END 2026-12-14 14:59:57

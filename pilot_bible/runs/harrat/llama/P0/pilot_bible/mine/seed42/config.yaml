@@ -1,0 +1,4 @@
+run_id: harrat/llama/P0/pilot_bible/mine/seed42
+model: llama
+eval_sets: [mine, test]
+mode: generate

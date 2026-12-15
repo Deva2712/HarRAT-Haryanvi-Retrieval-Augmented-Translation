@@ -1,0 +1,4 @@
+run_id: harrat/qwen/P0/pilot_bible/mine/seed42
+model: qwen
+eval_sets: [mine, test]
+mode: generate

@@ -1,0 +1,98 @@
+QUOTA: account 30552 MB of 51200, harrat 840 MB
+error: Request failed after 3 retries in 46.3s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 1 of 24) 15:53:15; waiting 5 min
+error: Request failed after 3 retries in 48.1s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 2 of 24) 15:59:04; waiting 5 min
+error: Request failed after 3 retries in 45.9s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/9d/dc/62d62eb4f91eb721bcf46da51b13e9872ccd8fa7e60eb8ba7b7baeac72c6/cuda_bindings-12.9.7-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/9d/dc/62d62eb4f91eb721bcf46da51b13e9872ccd8fa7e60eb8ba7b7baeac72c6/cuda_bindings-12.9.7-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 3 of 24) 16:04:51; waiting 5 min
+error: Request failed after 3 retries in 46.2s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 4 of 24) 16:10:38; waiting 5 min
+error: Request failed after 3 retries in 46.7s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 5 of 24) 16:16:27; waiting 5 min
+error: Request failed after 3 retries in 46.4s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 6 of 24) 16:22:13; waiting 5 min
+error: Request failed after 3 retries in 45.5s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 7 of 24) 16:27:59; waiting 5 min
+error: Request failed after 3 retries in 44.6s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 8 of 24) 16:33:44; waiting 5 min
+error: Request failed after 3 retries in 45.3s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 9 of 24) 16:39:29; waiting 5 min
+error: Request failed after 3 retries in 45.8s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 10 of 24) 16:45:15; waiting 5 min
+error: Request failed after 3 retries in 44.6s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 11 of 24) 16:51:00; waiting 5 min
+error: Request failed after 3 retries in 48.2s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/9d/dc/62d62eb4f91eb721bcf46da51b13e9872ccd8fa7e60eb8ba7b7baeac72c6/cuda_bindings-12.9.7-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/9d/dc/62d62eb4f91eb721bcf46da51b13e9872ccd8fa7e60eb8ba7b7baeac72c6/cuda_bindings-12.9.7-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 12 of 24) 16:56:50; waiting 5 min
+error: Request failed after 3 retries in 44.6s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 13 of 24) 17:02:34; waiting 5 min
+error: Request failed after 3 retries in 44.2s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 14 of 24) 17:08:19; waiting 5 min
+error: Request failed after 3 retries in 46.3s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 15 of 24) 17:14:05; waiting 5 min
+error: Request failed after 3 retries in 47.5s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+install failed (try 16 of 24) 17:19:53; waiting 5 min
+slurmstepd: error: *** JOB 47049 ON dgxa CANCELLED AT 2026-12-14T17:22:59 ***

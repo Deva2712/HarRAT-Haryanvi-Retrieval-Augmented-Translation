@@ -1,0 +1,59 @@
+QUOTA: account 31247 MB of 51200, harrat 1536 MB
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 1 of 24) 11:24:31; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 2 of 24) 11:29:31; waiting 5 min
+Looking in links: /tmp/harrat_DGX_USER_47071/tmp/tmpjjejuuri
+Processing /tmp/harrat_DGX_USER_47071/tmp/tmpjjejuuri/pip-26.2.1-py3-none-any.whl
+Installing collected packages: pip
+Successfully installed pip-26.2.1
+  WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")': /packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+  WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")': /packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+  WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")': /packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+  WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")': /packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+  WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")': /packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+error: connection-timeout
+
+× Unable to fetch https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+╰─> files.pythonhosted.org didn't respond within 15 seconds
+
+hint: This is probably a temporary issue with the remote server or the network connection. If this error persists, check the network configuration. There may be a firewall or proxy that's preventing the connection.
+install failed (try 3 of 24) 11:36:13; waiting 5 min
+Looking in links: /tmp/harrat_DGX_USER_47071/tmp/tmphjzfir8c
+Processing /tmp/harrat_DGX_USER_47071/tmp/tmphjzfir8c/pip-26.2.1-py3-none-any.whl
+Installing collected packages: pip
+Successfully installed pip-26.2.1
+  WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")': /packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+  WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")': /packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+  WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")': /packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+  WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")': /packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+  WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")': /packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+error: connection-timeout
+
+× Unable to fetch https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+╰─> files.pythonhosted.org didn't respond within 15 seconds
+
+hint: This is probably a temporary issue with the remote server or the network connection. If this error persists, check the network configuration. There may be a firewall or proxy that's preventing the connection.
+install failed (try 4 of 24) 11:42:54; waiting 5 min
+Looking in links: /tmp/harrat_DGX_USER_47071/tmp/tmphstzzsxt
+Processing /tmp/harrat_DGX_USER_47071/tmp/tmphstzzsxt/pip-26.2.1-py3-none-any.whl
+Installing collected packages: pip
+Successfully installed pip-26.2.1
+torch 2.11.0+cu126 cuda available True
+QUOTA: account 31247 MB of 51200, harrat 1536 MB
+== configs/pilot_bible/gemma/P7__pilot_bible__all.yaml 2026-12-15 11:50:52
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [01:53<01:53, 113.19s/it]Fetching 2 files: 100%|██████████| 2/2 [02:26<00:00, 66.35s/it] Fetching 2 files: 100%|██████████| 2/2 [02:26<00:00, 73.38s/it]
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<05:32,  2.65it/s]Loading weights:   0%|          | 3/883 [00:00<02:13,  6.59it/s]Loading weights:   2%|▏         | 18/883 [00:00<00:20, 42.37it/s]Loading weights:   5%|▍         | 43/883 [00:00<00:09, 92.85it/s]Loading weights:   8%|▊         | 68/883 [00:00<00:06, 129.67it/s]Loading weights:  10%|▉         | 88/883 [00:00<00:05, 147.56it/s]Loading weights:  12%|█▏        | 108/883 [00:01<00:04, 157.01it/s]Loading weights:  15%|█▌        | 133/883 [00:01<00:04, 177.75it/s]Loading weights:  18%|█▊        | 155/883 [00:01<00:03, 189.38it/s]Loading weights:  20%|█▉        | 175/883 [00:01<00:03, 185.47it/s]Loading weights:  23%|██▎       | 199/883 [00:01<00:03, 196.05it/s]Loading weights:  25%|██▌       | 224/883 [00:01<00:03, 205.19it/s]Loading weights:  28%|██▊       | 245/883 [00:01<00:03, 201.68it/s]Loading weights:  30%|███       | 266/883 [00:01<00:03, 190.87it/s]Loading weights:  33%|███▎      | 290/883 [00:01<00:02, 200.63it/s]Loading weights:  36%|███▌      | 315/883 [00:02<00:02, 211.40it/s]Loading weights:  38%|███▊      | 339/883 [00:02<00:02, 219.27it/s]Loading weights:  41%|████      | 362/883 [00:02<00:02, 214.65it/s]Loading weights:  43%|████▎     | 384/883 [00:02<00:02, 203.96it/s]Loading weights:  46%|████▌     | 407/883 [00:02<00:02, 205.97it/s]Loading weights:  49%|████▉     | 432/883 [00:02<00:02, 212.57it/s]Loading weights:  57%|█████▋    | 503/883 [00:02<00:01, 349.14it/s]Loading weights:  70%|██████▉   | 615/883 [00:02<00:00, 562.25it/s]Loading weights:  82%|████████▏ | 721/883 [00:02<00:00, 704.26it/s]Loading weights:  93%|█████████▎| 825/883 [00:03<00:00, 796.67it/s]Loading weights: 100%|██████████| 883/883 [00:03<00:00, 284.84it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  25%|██▌       | 2/8 [00:00<00:00,  7.53it/s]Fetching 8 files:  75%|███████▌  | 6/8 [00:00<00:00, 14.95it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  5.59it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  6.54it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  29%|██▊       | 2/7 [00:00<00:00,  8.03it/s]Fetching 7 files:  71%|███████▏  | 5/7 [00:00<00:00, 11.79it/s]Fetching 7 files: 100%|██████████| 7/7 [00:01<00:00,  3.20it/s]Fetching 7 files: 100%|██████████| 7/7 [00:01<00:00,  3.95it/s]
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+completed: harrat/gemma/P7/pilot_bible/all/seed42
+RUN configs/pilot_bible/gemma/P7__pilot_bible__all.yaml EXIT 0
+44 result rows -> /dgxa_home/DGX_USER/harrat/pilot_bible/results/auto.json
+SCRATCH USED (deleted now): 17G	/tmp/harrat_DGX_USER_47071
+QUOTA: account 31705 MB of 51200, harrat 1994 MB
+JOB END 2026-12-15 18:16:36

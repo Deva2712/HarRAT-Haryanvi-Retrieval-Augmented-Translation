@@ -1,0 +1,4 @@
+run_id: harrat/gemma/P0/pilot_bible/mine/seed42
+model: gemma
+eval_sets: [mine, test]
+mode: generate

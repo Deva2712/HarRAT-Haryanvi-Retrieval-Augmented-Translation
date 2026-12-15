@@ -1,0 +1,17 @@
+{
+ "note": "PILOT: model_mined only, no validator, no review",
+ "candidates": 2000,
+ "kept": 2000,
+ "records": {
+  "train": 1600,
+  "dev": 200,
+  "diag": 200
+ },
+ "mined_from": {
+  "qwen": 667,
+  "gemma": 667,
+  "llama": 666
+ },
+ "rejected_is_the_hindi_input": 580,
+ "chrf_rejected_vs_chosen": 20.1
+}

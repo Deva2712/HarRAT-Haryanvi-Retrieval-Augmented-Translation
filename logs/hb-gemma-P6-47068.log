@@ -1,0 +1,102 @@
+QUOTA: account 31247 MB of 51200, harrat 1536 MB
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 1 of 24) 05:23:57; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 2 of 24) 05:28:58; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 3 of 24) 05:33:58; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 4 of 24) 05:38:59; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 5 of 24) 05:43:59; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 6 of 24) 05:48:59; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 7 of 24) 05:53:59; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 8 of 24) 05:59:00; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 9 of 24) 06:04:00; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 10 of 24) 06:09:00; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 11 of 24) 06:14:01; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 12 of 24) 06:19:01; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 13 of 24) 06:24:01; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 14 of 24) 06:29:02; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 15 of 24) 06:34:02; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 16 of 24) 06:39:02; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 17 of 24) 06:44:03; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 18 of 24) 06:49:03; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 19 of 24) 06:54:03; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 20 of 24) 06:59:03; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 21 of 24) 07:04:04; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 22 of 24) 07:09:04; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 23 of 24) 07:14:04; waiting 5 min
+usage: python -m ensurepip [-h] [--version] [-v] [-U] [--user] [--root ROOT]
+                           [--altinstall] [--default-pip]
+python -m ensurepip: error: unrecognized arguments: -q
+install failed (try 24 of 24) 07:19:05; waiting 5 min
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import peft
+ModuleNotFoundError: No module named 'peft'
+STOP: install failed

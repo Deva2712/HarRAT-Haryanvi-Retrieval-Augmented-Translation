@@ -1,0 +1,7 @@
+QUOTA: account 30552 MB of 51200, harrat 840 MB
+error: Request failed after 3 retries in 46.6s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+STOP: install failed

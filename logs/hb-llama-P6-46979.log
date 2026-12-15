@@ -1,0 +1,7 @@
+QUOTA: account 30552 MB of 51200, harrat 840 MB
+error: Request failed after 3 retries in 44.0s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata)
+  cause: client error (Connect)
+  cause: operation timed out
+STOP: install failed

@@ -1,0 +1,17 @@
+QUOTA: account 32048 MB of 51200, harrat 2337 MB
+torch 2.11.0+cu126 cuda available True
+== PRE pilot_prefs.py build
+preference files exist already; nothing built
+QUOTA: account 32048 MB of 51200, harrat 2337 MB
+== configs/pilot_bible/gemma/P4__pilot_bible__all.yaml 2026-12-15 22:05:23
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [01:19<01:19, 79.36s/it]Fetching 2 files: 100%|██████████| 2/2 [01:57<00:00, 54.89s/it]Fetching 2 files: 100%|██████████| 2/2 [01:57<00:00, 58.56s/it]
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<06:44,  2.18it/s]Loading weights:   0%|          | 3/883 [00:00<02:51,  5.12it/s]Loading weights:   2%|▏         | 18/883 [00:00<00:24, 35.54it/s]Loading weights:   5%|▍         | 42/883 [00:00<00:10, 81.64it/s]Loading weights:   6%|▋         | 57/883 [00:00<00:08, 97.32it/s]Loading weights:   9%|▉         | 81/883 [00:01<00:06, 133.11it/s]Loading weights:  11%|█         | 98/883 [00:01<00:05, 139.20it/s]Loading weights:  14%|█▎        | 121/883 [00:01<00:04, 156.77it/s]Loading weights:  16%|█▌        | 143/883 [00:01<00:04, 173.07it/s]Loading weights:  18%|█▊        | 162/883 [00:01<00:04, 164.00it/s]Loading weights:  21%|██        | 185/883 [00:01<00:03, 176.56it/s]Loading weights:  23%|██▎       | 204/883 [00:01<00:03, 174.80it/s]Loading weights:  25%|██▌       | 224/883 [00:01<00:03, 178.02it/s]Loading weights:  28%|██▊       | 243/883 [00:01<00:03, 178.43it/s]Loading weights:  30%|██▉       | 263/883 [00:02<00:03, 182.12it/s]Loading weights:  32%|███▏      | 282/883 [00:02<00:03, 178.37it/s]Loading weights:  34%|███▍      | 302/883 [00:02<00:03, 181.14it/s]Loading weights:  36%|███▋      | 321/883 [00:02<00:03, 181.47it/s]Loading weights:  39%|███▊      | 341/883 [00:02<00:02, 184.42it/s]Loading weights:  41%|████      | 360/883 [00:02<00:02, 180.37it/s]Loading weights:  43%|████▎     | 380/883 [00:02<00:02, 185.12it/s]Loading weights:  45%|████▌     | 399/883 [00:02<00:02, 185.51it/s]Loading weights:  47%|████▋     | 419/883 [00:02<00:02, 186.02it/s]Loading weights:  50%|████▉     | 438/883 [00:03<00:02, 184.68it/s]Loading weights:  57%|█████▋    | 505/883 [00:03<00:01, 324.21it/s]Loading weights:  68%|██████▊   | 599/883 [00:03<00:00, 495.12it/s]Loading weights:  78%|███████▊  | 689/883 [00:03<00:00, 611.43it/s]Loading weights:  90%|████████▉ | 791/883 [00:03<00:00, 727.87it/s]Loading weights: 100%|█████████▉| 879/883 [00:03<00:00, 772.24it/s]Loading weights: 100%|██████████| 883/883 [00:03<00:00, 248.88it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  25%|██▌       | 2/8 [00:00<00:00,  8.17it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  7.68it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  7.70it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  29%|██▊       | 2/7 [00:00<00:00,  8.25it/s]Fetching 7 files: 100%|██████████| 7/7 [00:03<00:00,  2.13it/s]Fetching 7 files: 100%|██████████| 7/7 [00:03<00:00,  2.27it/s]
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+completed: harrat/gemma/P4/pilot_bible/all/seed42
+RUN configs/pilot_bible/gemma/P4__pilot_bible__all.yaml EXIT 0
+64 result rows -> /dgxa_home/DGX_USER/harrat/pilot_bible/results/auto.json
+SCRATCH USED (deleted now): 17G	/tmp/harrat_DGX_USER_47150
+QUOTA: account 32506 MB of 51200, harrat 2795 MB
+JOB END 2026-12-15 23:26:07

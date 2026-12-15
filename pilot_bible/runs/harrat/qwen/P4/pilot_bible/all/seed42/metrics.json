@@ -1,0 +1,61 @@
+{
+ "mode": "dpo",
+ "device": "cuda",
+ "load_4bit": true,
+ "model": {
+  "repo": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "licence": "apache-2.0",
+  "gated": false
+ },
+ "index_check": "6369 pool pairs, all from training productions",
+ "lora_modules": {
+  "count": 128,
+  "families": [
+   "down_proj",
+   "gate_proj",
+   "k_proj",
+   "o_proj",
+   "q_proj",
+   "up_proj",
+   "v_proj"
+  ],
+  "trainable_params": 84934656
+ },
+ "dpo": {
+  "start": {
+   "pref_acc": 0.97,
+   "dev_chrf": 40.39344269438704,
+   "loss": 0.6931471824645996
+  },
+  "history": [
+   {
+    "step": 200,
+    "pref_acc": 1.0,
+    "dev_chrf": 39.706867767798784
+   },
+   {
+    "step": 400,
+    "pref_acc": 1.0,
+    "dev_chrf": 39.45543092097056
+   },
+   {
+    "step": 600,
+    "pref_acc": 1.0,
+    "dev_chrf": 39.41728070637692
+   },
+   {
+    "step": 800,
+    "pref_acc": 1.0,
+    "dev_chrf": 39.24472043843213
+   }
+  ],
+  "pref_train": 1600,
+  "pref_dev": 200,
+  "rule": "best dev preference accuracy with dev chrF++ drop <= 1 point",
+  "selected": 0
+ },
+ "train_hours": 0.948897257314788,
+ "wall_hours": 1.9277685549524095,
+ "peak_gb": 8.958189964294434
+}

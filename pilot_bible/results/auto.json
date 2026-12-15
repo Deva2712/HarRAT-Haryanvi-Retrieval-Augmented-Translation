@@ -1,5 +1,41 @@
 [
  {
+  "run_id": "harrat/gemma/P0/pilot_bible/mine/seed42",
+  "set": "mine",
+  "direction": "hi2har",
+  "n": 2000,
+  "empty": 0,
+  "chrf": 21.517909776523673,
+  "bleu": 2.2481768153660138
+ },
+ {
+  "run_id": "harrat/gemma/P0/pilot_bible/mine/seed42",
+  "set": "mine",
+  "direction": "har2hi",
+  "n": 2000,
+  "empty": 0,
+  "chrf": 31.856581625897118,
+  "bleu": 8.166259101748386
+ },
+ {
+  "run_id": "harrat/gemma/P0/pilot_bible/mine/seed42",
+  "set": "test",
+  "direction": "hi2har",
+  "n": 500,
+  "empty": 0,
+  "chrf": 21.110416928220733,
+  "bleu": 1.6502158200130783
+ },
+ {
+  "run_id": "harrat/gemma/P0/pilot_bible/mine/seed42",
+  "set": "test",
+  "direction": "har2hi",
+  "n": 500,
+  "empty": 0,
+  "chrf": 30.06247844424001,
+  "bleu": 6.863578108459308
+ },
+ {
   "run_id": "harrat/gemma/P2/pilot_bible/1k/seed42",
   "set": "flores",
   "direction": "hi2har",
@@ -106,6 +142,114 @@
   "empty": 0,
   "chrf": 48.27538827625203,
   "bleu": 18.554754709649693
+ },
+ {
+  "run_id": "harrat/gemma/P4/pilot_bible/all/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 21.669192909997584,
+  "bleu": 1.9839724076776466
+ },
+ {
+  "run_id": "harrat/gemma/P4/pilot_bible/all/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 38.06369773682735,
+  "bleu": 13.995498147372876
+ },
+ {
+  "run_id": "harrat/gemma/P4/pilot_bible/all/seed42",
+  "set": "test",
+  "direction": "hi2har",
+  "n": 500,
+  "empty": 0,
+  "chrf": 60.63135147006389,
+  "bleu": 39.267141139743
+ },
+ {
+  "run_id": "harrat/gemma/P4/pilot_bible/all/seed42",
+  "set": "test",
+  "direction": "har2hi",
+  "n": 500,
+  "empty": 0,
+  "chrf": 65.4601595762384,
+  "bleu": 46.789011975057576
+ },
+ {
+  "run_id": "harrat/gemma/P7/pilot_bible/all/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 27.856257008621192,
+  "bleu": 4.702672889479857
+ },
+ {
+  "run_id": "harrat/gemma/P7/pilot_bible/all/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 38.30302953979868,
+  "bleu": 13.379760194590933
+ },
+ {
+  "run_id": "harrat/gemma/P7/pilot_bible/all/seed42",
+  "set": "test",
+  "direction": "hi2har",
+  "n": 500,
+  "empty": 0,
+  "chrf": 59.22332836552145,
+  "bleu": 38.28274285462014
+ },
+ {
+  "run_id": "harrat/gemma/P7/pilot_bible/all/seed42",
+  "set": "test",
+  "direction": "har2hi",
+  "n": 500,
+  "empty": 0,
+  "chrf": 64.39724401784157,
+  "bleu": 44.902403302399186
+ },
+ {
+  "run_id": "harrat/llama/P0/pilot_bible/mine/seed42",
+  "set": "mine",
+  "direction": "hi2har",
+  "n": 2000,
+  "empty": 0,
+  "chrf": 16.614217363851765,
+  "bleu": 1.799521867917498
+ },
+ {
+  "run_id": "harrat/llama/P0/pilot_bible/mine/seed42",
+  "set": "mine",
+  "direction": "har2hi",
+  "n": 2000,
+  "empty": 0,
+  "chrf": 28.382697700867567,
+  "bleu": 5.311862546920158
+ },
+ {
+  "run_id": "harrat/llama/P0/pilot_bible/mine/seed42",
+  "set": "test",
+  "direction": "hi2har",
+  "n": 500,
+  "empty": 0,
+  "chrf": 17.245254822318028,
+  "bleu": 1.2952929585331394
+ },
+ {
+  "run_id": "harrat/llama/P0/pilot_bible/mine/seed42",
+  "set": "test",
+  "direction": "har2hi",
+  "n": 500,
+  "empty": 0,
+  "chrf": 27.223085355215602,
+  "bleu": 4.596064773448631
  },
  {
   "run_id": "harrat/llama/P2/pilot_bible/1k/seed42",
@@ -216,6 +360,42 @@
   "bleu": 12.844733711215996
  },
  {
+  "run_id": "harrat/qwen/P0/pilot_bible/mine/seed42",
+  "set": "mine",
+  "direction": "hi2har",
+  "n": 2000,
+  "empty": 0,
+  "chrf": 22.31143357098717,
+  "bleu": 2.499908008849568
+ },
+ {
+  "run_id": "harrat/qwen/P0/pilot_bible/mine/seed42",
+  "set": "mine",
+  "direction": "har2hi",
+  "n": 2000,
+  "empty": 0,
+  "chrf": 32.47811870286744,
+  "bleu": 9.092392600107498
+ },
+ {
+  "run_id": "harrat/qwen/P0/pilot_bible/mine/seed42",
+  "set": "test",
+  "direction": "hi2har",
+  "n": 500,
+  "empty": 0,
+  "chrf": 21.075649053879562,
+  "bleu": 1.6332941015921543
+ },
+ {
+  "run_id": "harrat/qwen/P0/pilot_bible/mine/seed42",
+  "set": "test",
+  "direction": "har2hi",
+  "n": 500,
+  "empty": 0,
+  "chrf": 30.002170800169946,
+  "bleu": 7.203968475715371
+ },
+ {
   "run_id": "harrat/qwen/P2/pilot_bible/1k/seed42",
   "set": "flores",
   "direction": "hi2har",
@@ -322,5 +502,77 @@
   "empty": 0,
   "chrf": 29.805329702047196,
   "bleu": 7.784615533980921
+ },
+ {
+  "run_id": "harrat/qwen/P4/pilot_bible/all/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 24.224590492105477,
+  "bleu": 2.7291777285151815
+ },
+ {
+  "run_id": "harrat/qwen/P4/pilot_bible/all/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 41.06129147995823,
+  "bleu": 15.972746864747673
+ },
+ {
+  "run_id": "harrat/qwen/P4/pilot_bible/all/seed42",
+  "set": "test",
+  "direction": "hi2har",
+  "n": 500,
+  "empty": 0,
+  "chrf": 60.82841510221275,
+  "bleu": 39.97188810122848
+ },
+ {
+  "run_id": "harrat/qwen/P4/pilot_bible/all/seed42",
+  "set": "test",
+  "direction": "har2hi",
+  "n": 500,
+  "empty": 0,
+  "chrf": 67.71666311401056,
+  "bleu": 48.28984556544973
+ },
+ {
+  "run_id": "harrat/qwen/P6/pilot_bible/all/seed42",
+  "set": "flores",
+  "direction": "hi2har",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 27.08334760641164,
+  "bleu": 4.059972476981571
+ },
+ {
+  "run_id": "harrat/qwen/P6/pilot_bible/all/seed42",
+  "set": "flores",
+  "direction": "har2hi",
+  "n": 1012,
+  "empty": 0,
+  "chrf": 41.99580913486666,
+  "bleu": 17.052684559307384
+ },
+ {
+  "run_id": "harrat/qwen/P6/pilot_bible/all/seed42",
+  "set": "test",
+  "direction": "hi2har",
+  "n": 500,
+  "empty": 0,
+  "chrf": 61.385942711318485,
+  "bleu": 40.56758688076011
+ },
+ {
+  "run_id": "harrat/qwen/P6/pilot_bible/all/seed42",
+  "set": "test",
+  "direction": "har2hi",
+  "n": 500,
+  "empty": 0,
+  "chrf": 66.92170692623928,
+  "bleu": 47.44189457204557
  }
 ]
